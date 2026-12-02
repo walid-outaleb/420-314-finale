@@ -31,25 +31,6 @@ Un écran LCD à contrôleur compatible HD44780, en mode parallèle 4 bits, est 
 | D6 | D11 | 38 |
 | D7 | D12 | 47 |
 
-Le modèle exact doit être confirmé avant le câblage : le module pourrait avoir une interface différente. Pour une interface parallèle compatible, R/W sera relié à GND; vérifier les niveaux de commande, l'alimentation, le contraste et le rétroéclairage avant de brancher. L'intégration sera réalisée au livrable 3.
-
-Documentation consultée :
-
-- [Brochage Nano ESP32 (Arduino)](https://docs.arduino.cc/tutorials/nano-esp32/cheat-sheet/)
-- [Référence MicroPython ESP32](https://docs.micropython.org/en/latest/esp32/quickref.html)
-- [LCD 1602 et interface parallèle (Keyestudio)](https://wiki.keyestudio.com/Ks0069%2872%2C_73%29_keyestudio_Basic_Starter_Kit_for_Arduino_Starters)
-- [Module DEL 3 W Keyestudio (référence à comparer au matériel remis)](https://wiki.keyestudio.com/Ks0010_keyestudio_3W_LED_Module)
-
-## Résultats à relever en classe
-
-- [ ] Photocellule : variation constatée.
-- [ ] PIR : mouvement détecté.
-- [ ] Bouton : appui détecté.
-- [ ] DEL : variation d'intensité constatée.
-- [ ] Buzzer : bip entendu.
-- [ ] Modèle exact du LCD confirmé.
-
-Les scripts sont préparés; aucun essai sur le montage physique n'a encore été effectué.
 
 ## Utilisation de l'IA
 
